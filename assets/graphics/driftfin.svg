@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect x="0" y="0" width="600" height="400" fill="#FFFFFF"/>
+
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="rgba(17,17,17,0.6)"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111111" font-weight="600">Driftfin</text>
+  <text x="40" y="62" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="rgba(17,17,17,0.5)">autonomous job-application agent</text>
+
+  <!-- connecting arrows -->
+  <g stroke="rgba(17,17,17,0.6)" stroke-width="1.25" marker-end="url(#arrow2)">
+    <line x1="155" y1="200" x2="188" y2="200"/>
+    <line x1="290" y1="200" x2="323" y2="200"/>
+    <line x1="425" y1="200" x2="458" y2="200"/>
+  </g>
+
+  <!-- stage 1: Discover -->
+  <rect x="40" y="170" width="115" height="60" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <circle cx="97" cy="190" r="9" fill="none" stroke="#111111" stroke-width="1.25"/>
+  <line x1="103" y1="196" x2="110" y2="203" stroke="#111111" stroke-width="1.25"/>
+  <text x="97" y="222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#111111">Discover</text>
+
+  <!-- stage 2: Evaluate -->
+  <rect x="188" y="170" width="102" height="60" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <path d="M228,192 l6,10 l6,-16" fill="none" stroke="#111111" stroke-width="1.25"/>
+  <text x="239" y="222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#111111">Evaluate</text>
+
+  <!-- stage 3: Tailor Resume -->
+  <rect x="323" y="170" width="102" height="60" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <rect x="360" y="182" width="28" height="16" fill="none" stroke="#111111" stroke-width="1"/>
+  <line x1="364" y1="187" x2="384" y2="187" stroke="#111111" stroke-width="0.75"/>
+  <line x1="364" y1="192" x2="380" y2="192" stroke="#111111" stroke-width="0.75"/>
+  <text x="374" y="222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#111111">Tailor Resume</text>
+
+  <!-- stage 4: Submit -->
+  <rect x="458" y="170" width="102" height="60" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <path d="M497,196 l8,-12 l8,12" fill="none" stroke="#111111" stroke-width="1.25"/>
+  <line x1="505" y1="184" x2="505" y2="200" stroke="#111111" stroke-width="1.25"/>
+  <text x="509" y="222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#111111">Submit</text>
+
+  <text x="97" y="252" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="rgba(17,17,17,0.5)">job boards</text>
+  <text x="239" y="252" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="rgba(17,17,17,0.5)">role fit score</text>
+  <text x="374" y="252" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="rgba(17,17,17,0.5)">generated PDF</text>
+  <text x="509" y="252" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="rgba(17,17,17,0.5)">browser automation</text>
+
+  <text x="300" y="320" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="rgba(17,17,17,0.5)">applications tracked to CSV</text>
+</svg>

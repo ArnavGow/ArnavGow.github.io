@@ -18,24 +18,33 @@
   function setTheme(theme) {
     body.setAttribute("data-theme", theme);
     if (themeToggle) {
-      themeToggle.textContent = theme === "night" ? "Paper Edition" : "Night Edition";
+      themeToggle.textContent = theme === "dark" ? "Light" : "Dark";
     }
   }
 
   function initializeTheme() {
     const stored = localStorage.getItem("portfolio-theme");
-    if (stored === "paper" || stored === "night") {
+    if (stored === "light" || stored === "dark") {
       setTheme(stored);
       return;
     }
-    setTheme(prefersNight.matches ? "night" : "paper");
+    setTheme(prefersNight.matches ? "dark" : "light");
   }
 
   function toggleTheme() {
-    const nextTheme = body.getAttribute("data-theme") === "night" ? "paper" : "night";
+    const nextTheme = body.getAttribute("data-theme") === "dark" ? "light" : "dark";
     setTheme(nextTheme);
     localStorage.setItem("portfolio-theme", nextTheme);
     redrawCharts();
+  }
+
+  function initializeVideoSpeed() {
+    const hivemindVideo = document.getElementById("hivemindVideo");
+    if (!hivemindVideo) return;
+    hivemindVideo.playbackRate = 2;
+    hivemindVideo.addEventListener("loadedmetadata", function () {
+      hivemindVideo.playbackRate = 2;
+    });
   }
 
   function initializeMenu() {
@@ -83,7 +92,7 @@
       const isExpanded = projectsToggle.getAttribute("aria-expanded") === "true";
       projectsOverflow.hidden = isExpanded;
       projectsToggle.setAttribute("aria-expanded", String(!isExpanded));
-      projectsToggle.textContent = isExpanded ? "See More Projects" : "Show Fewer Projects";
+      projectsToggle.textContent = isExpanded ? "Show 8 More Projects" : "Show Fewer";
     });
   }
 
@@ -112,7 +121,7 @@
   }
 
   async function loadActivities() {
-    const response = await fetch("activities.csv");
+    const response = await fetch("activities.csv", { cache: "no-store" });
     const text = await response.text();
     const rows = text.trim().split(/\r?\n/);
     const headers = splitCSVRow(rows[0]);
@@ -140,7 +149,7 @@
         date: date,
         type: type,
         elapsed: Number.isFinite(movingSec) ? movingSec : 0,
-        distanceKm: Number.isFinite(distanceMeters) ? distanceMeters / 1000 : 0
+        distanceMi: Number.isFinite(distanceMeters) ? distanceMeters / 1609.34 : 0
       };
     }).filter(function (activity) {
       return activity.date instanceof Date && !Number.isNaN(activity.date.getTime());
@@ -148,7 +157,7 @@
   }
 
   async function loadSportsData() {
-    const response = await fetch("sportsbettingData.json");
+    const response = await fetch("sportsbettingData.json", { cache: "no-store" });
     const raw = await response.json();
     sportsData = raw.map(function (entry) {
       return { date: new Date(entry.date), value: entry.value };
@@ -156,8 +165,8 @@
   }
 
   async function loadPokerData() {
-    const csvUrl = "https://docs.google.com/spreadsheets/d/1dpwwxn2avkUzymx83_BfbRH2NsWpwYnoeW_-Otkpi_A/export?format=csv";
-    const response = await fetch(csvUrl);
+    const csvUrl = "poker.csv";
+    const response = await fetch(csvUrl, { cache: "no-store" });
     const text = await response.text();
     const rows = text.trim().split(/\r?\n/);
     const headers = rows[0].split(",");
@@ -204,7 +213,7 @@
       date.setHours(0, 0, 0, 0);
       const key = date.toISOString().slice(0, 10);
       const current = buckets.get(key) || 0;
-      buckets.set(key, current + activity.distanceKm);
+      buckets.set(key, current + activity.distanceMi);
     });
     return Array.from(buckets.entries())
       .map(function (entry) {
@@ -350,10 +359,10 @@
 
   function updateTraining() {
     const recent = getRecentActivities();
-    const totalDistance = recent.reduce(function (sum, activity) { return sum + activity.distanceKm; }, 0);
+    const totalDistance = recent.reduce(function (sum, activity) { return sum + activity.distanceMi; }, 0);
     const totalHours = recent.reduce(function (sum, activity) { return sum + activity.elapsed / 3600; }, 0);
     const longest = recent.reduce(function (max, activity) {
-      return Math.max(max, activity.distanceKm);
+      return Math.max(max, activity.distanceMi);
     }, 0);
 
     const distanceEl = document.getElementById("trainingDistance");
@@ -362,10 +371,10 @@
     const longestEl = document.getElementById("trainingLongest");
     const listEl = document.getElementById("trainingRecent");
 
-    if (distanceEl) distanceEl.textContent = totalDistance.toFixed(1) + " km";
+    if (distanceEl) distanceEl.textContent = totalDistance.toFixed(1) + " mi";
     if (hoursEl) hoursEl.textContent = totalHours.toFixed(1) + " h";
     if (countEl) countEl.textContent = String(recent.length);
-    if (longestEl) longestEl.textContent = longest.toFixed(1) + " km";
+    if (longestEl) longestEl.textContent = longest.toFixed(1) + " mi";
 
     if (listEl) {
       listEl.innerHTML = "";
@@ -381,8 +390,8 @@
           " / " +
           durationText +
           " / " +
-          activity.distanceKm.toFixed(1) +
-          " km</span></span><span class=\"session-age\">" +
+          activity.distanceMi.toFixed(1) +
+          " mi</span></span><span class=\"session-age\">" +
           formatRelative(activity.date) +
           "</span>";
         listEl.appendChild(item);
@@ -408,7 +417,9 @@
       element.textContent = "Unavailable";
       return;
     }
-    element.textContent = series[series.length - 1].value.toFixed(2);
+    const value = series[series.length - 1].value;
+    const sign = value < 0 ? "-" : "+";
+    element.textContent = sign + "$" + Math.abs(value).toFixed(2);
   }
 
   function updatePoker(days) {
@@ -487,6 +498,7 @@
     themeToggle.addEventListener("click", toggleTheme);
   }
   initializeMenu();
+  initializeVideoSpeed();
   initializeProjectsToggle();
   initializeReveal();
   initializeControls();

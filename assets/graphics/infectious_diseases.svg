@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect x="0" y="0" width="600" height="400" fill="#FFFFFF"/>
+
+  <text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111111" font-weight="600">Infectious Diseases DB</text>
+  <text x="40" y="62" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="rgba(17,17,17,0.5)">relational schema · joins &amp; aggregates</text>
+
+  <!-- relationship lines -->
+  <g stroke="rgba(17,17,17,0.55)" stroke-width="1.25">
+    <line x1="196" y1="200" x2="270" y2="200"/>
+    <line x1="330" y1="200" x2="404" y2="200"/>
+  </g>
+  <!-- crow's foot style ticks -->
+  <g stroke="rgba(17,17,17,0.55)" stroke-width="1">
+    <line x1="264" y1="194" x2="264" y2="206"/>
+    <line x1="398" y1="194" x2="398" y2="206"/>
+  </g>
+
+  <!-- Patients table -->
+  <g>
+    <rect x="66" y="140" width="130" height="120" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+    <rect x="66" y="140" width="130" height="28" rx="4" fill="#F5F5F4" stroke="#111111" stroke-width="1.25"/>
+    <text x="131" y="159" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#111111" font-weight="600">Patients</text>
+    <text x="80" y="188" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">patient_id (PK)</text>
+    <text x="80" y="206" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="rgba(17,17,17,0.7)">name</text>
+    <text x="80" y="224" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="rgba(17,17,17,0.7)">date_of_birth</text>
+  </g>
+
+  <!-- Cases table (center) -->
+  <g>
+    <rect x="235" y="140" width="130" height="120" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+    <rect x="235" y="140" width="130" height="28" rx="4" fill="#F5F5F4" stroke="#111111" stroke-width="1.25"/>
+    <text x="300" y="159" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#111111" font-weight="600">Cases</text>
+    <text x="249" y="188" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">case_id (PK)</text>
+    <text x="249" y="206" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="rgba(17,17,17,0.7)">patient_id (FK)</text>
+    <text x="249" y="224" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="rgba(17,17,17,0.7)">disease_id (FK)</text>
+  </g>
+
+  <!-- Diseases table -->
+  <g>
+    <rect x="404" y="140" width="130" height="120" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+    <rect x="404" y="140" width="130" height="28" rx="4" fill="#F5F5F4" stroke="#111111" stroke-width="1.25"/>
+    <text x="469" y="159" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#111111" font-weight="600">Diseases</text>
+    <text x="418" y="188" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">disease_id (PK)</text>
+    <text x="418" y="206" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="rgba(17,17,17,0.7)">name</text>
+    <text x="418" y="224" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="rgba(17,17,17,0.7)">pathogen_type</text>
+  </g>
+
+  <text x="300" y="308" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="rgba(17,17,17,0.5)">Java data-access layer over SQL schema</text>
+</svg>

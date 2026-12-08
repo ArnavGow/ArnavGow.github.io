@@ -3,35 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arnav Gowda | Research Dossier</title>
+  <title>Arnav Gowda</title>
   <meta
     name="description"
-    content="Arnav Gowda's portfolio spanning machine learning research, quantitative systems, and production AI projects."
+    content="Arnav Gowda: machine learning research, quantitative systems, and shipped AI products."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600;6..96,700;6..96,800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="icon" href="umd.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body data-theme="paper">
-  <div class="page-noise" aria-hidden="true"></div>
-  <div class="page-lines" aria-hidden="true"></div>
-
+<body data-theme="light">
   <header class="site-header">
     <div class="masthead">
-      <a href="#top" class="brand">
-        <span class="brand-kicker">Issue 04 / 2026</span>
-        <span class="brand-name">Arnav Gowda</span>
-      </a>
+      <a href="#top" class="brand">Arnav Gowda</a>
       <nav class="site-nav" id="siteNav" aria-label="Primary">
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="#analytics">Field Notes</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#analytics">Hobbies</a>
         <a href="#skills">Skills</a>
         <a href="resume.html">Resume</a>
       </nav>
@@ -41,7 +35,7 @@
           <a href="https://www.linkedin.com/in/arnav-gowda-86b835217/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
-          Night Edition
+          Dark
         </button>
         <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
           Menu
@@ -52,259 +46,16 @@
 
   <main id="top">
     <section class="hero section-shell reveal">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Machine Learning / Quantitative Systems / Research Engineering</p>
-          <h1>Research, production ML systems, and quant tooling without the filler.</h1>
-          <p class="lede">
-            I study Computer Science and Applied Mathematics at the University of Maryland,
-            build deployable AI systems, and write around geometric learning, representation
-            structure, and financial regime detection.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-solid" href="#research">Open Research Archive</a>
-            <a class="button button-outline" href="#projects">Browse Projects</a>
-            <a class="button button-outline" href="resume.html">Resume</a>
-          </div>
-        </div>
-        <aside class="hero-panel">
-          <div class="meta-row">
-            <span>Primary Lens</span>
-            <strong>Geometry, sequence models, scalable ML systems</strong>
-          </div>
-          <div class="meta-row">
-            <span>Current Threads</span>
-            <strong>JEPA priors, market regime detection, local-first AI tooling</strong>
-          </div>
-          <div class="meta-row">
-            <span>Operating Style</span>
-            <strong>Research depth paired with deployable engineering</strong>
-          </div>
-          <div class="stat-strip">
-            <article>
-              <span class="stat-label">Research</span>
-              <span class="stat-value">4</span>
-              <span class="stat-note">active paper tracks</span>
-            </article>
-            <article>
-              <span class="stat-label">Build</span>
-              <span class="stat-value">10+</span>
-              <span class="stat-note">portfolio systems</span>
-            </article>
-            <article>
-              <span class="stat-label">Focus</span>
-              <span class="stat-value">ML + infra</span>
-              <span class="stat-note">from theory to shipping</span>
-            </article>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="research" class="section-shell reveal">
-      <div class="section-heading">
-        <p class="eyebrow">Selected Papers</p>
-        <h2>Research</h2>
-      </div>
-      <div class="feature-research">
-        <article class="feature-card">
-          <div class="feature-header">
-            <p class="card-kicker">Completed / 2025-2026</p>
-            <h3>Walk-Forward Econometric-Graph Models for Volatility Regime Detection</h3>
-            <p class="feature-subtitle">When classical baselines win and where learned geometry adds value.</p>
-          </div>
-          <ul class="note-list">
-            <li>Uses walk-forward validation to cut the validation-to-test generalization gap that single-split evaluation inflates in nonstationary markets.</li>
-            <li>Shows EGARCH, HAR-RV, and MS-GARCH remain strong baselines for probability ranking and calibration on regime-transition prediction.</li>
-            <li>Finds learned geometry helps more on event-level detection and in hybrid ensembles than on raw probability ranking alone.</li>
-          </ul>
-          <div class="card-actions">
-            <a class="button button-solid" href="tda-gdl-regimeshift.pdf" target="_blank" rel="noreferrer">View PDF</a>
-            <a class="button button-outline" href="https://github.com/halli75/tda-gdl-regimeshift" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="feature-card feature-card-alt">
-          <div class="feature-header">
-            <p class="card-kicker">WIP / JEPA Theory</p>
-            <h3>Geometry-Adaptive JEPA</h3>
-            <p class="feature-subtitle">Optimal Latent Priors Beyond the Isotropic Gaussian with Provable Convergence</p>
-          </div>
-          <ul class="note-list">
-            <li>Shows that the isotropic SIGReg prior is provably suboptimal when intrinsic dimension <code>k</code> is smaller than latent dimension <code>d</code>, explaining low-dimensional failure modes.</li>
-            <li>Characterizes the unique optimal prior as a structured anisotropic Gaussian supported on the encoder's invariant <code>k</code>-dimensional subspace.</li>
-            <li>Introduces MASIGReg with anti-collapse guarantees, <code>O(k)</code> effective complexity, and a hardware-aware description of how projections and batch size shape stochastic gradient noise.</li>
-          </ul>
-          <div class="status-chip">Work In Progress</div>
-        </article>
-      </div>
-
-      <div class="card-grid card-grid-three">
-        <article class="paper-card">
-          <p class="card-kicker">Research / 2023-2024</p>
-          <h3>Hybrid DL &amp; NLP Cybersecurity for Small Businesses</h3>
-          <ul class="note-list compact">
-            <li>Frames SMEs as primary cyber targets that need enterprise-grade defense without enterprise security budgets.</li>
-            <li>Surveys cloud security stacks that combine DL, NLP, and RL, with benchmarked intrusion and phishing systems reaching near-98% to 99%+ reported accuracy.</li>
-            <li>Closes with practical deployment guidance around shared-responsibility controls, drift monitoring, and human oversight in cloud environments.</li>
-          </ul>
-          <div class="card-actions">
-            <a class="button button-outline" href="Cybersecurity final paper (6).pdf" target="_blank" rel="noreferrer">View PDF</a>
-          </div>
-        </article>
-        <article class="paper-card">
-          <p class="card-kicker">Research / 2022</p>
-          <h3>NFT Valuation &amp; Global Market Impact</h3>
-          <ul class="note-list compact">
-            <li>Argues collectible NFTs carried materially higher risk than traditional investments under standard risk-return valuation frameworks.</li>
-            <li>Finds only slight comovement with major crypto assets and almost no meaningful comovement across collectible NFT projects themselves.</li>
-            <li>Projects near-term decay in collectible NFT value while arguing the durable technology is digital possession and possible asset-security infrastructure.</li>
-          </ul>
-          <div class="card-actions">
-            <a class="button button-outline" href="paper1.pdf" target="_blank" rel="noreferrer">View PDF</a>
-          </div>
-        </article>
-        <article class="paper-card callout-card">
-          <p class="card-kicker">Research Posture</p>
-          <h3>Current themes</h3>
-          <p>
-            I am especially interested in geometry-aware representation learning, model collapse
-            avoidance, latent structure, and systems that turn theoretical insights into robust tooling.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section-shell reveal">
-      <div class="section-heading">
-        <h2>Projects</h2>
-        <p class="section-copy">Featured systems spanning production AI, local-first video tooling, and agentic workflow automation.</p>
-      </div>
-      <div class="card-grid card-grid-three projects-featured-grid">
-        <article class="project-card">
-          <p class="card-kicker">Platform</p>
-          <h3>AI Content Creation Platform</h3>
-          <ul class="note-list compact">
-            <li>Custom character creation with LoRA training, wardrobe management, and reusable creative assets.</li>
-            <li>Image/video generation plus face and full-character swaps with configurable motion, pose, and background controls.</li>
-            <li>Production SaaS stack built with AWS, TypeScript, and Python.</li>
-          </ul>
-          <p class="tag-row"><span>AWS</span><span>TypeScript</span><span>Python</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/escapematrix" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <p class="card-kicker">Open Source Video</p>
-          <h3>Motion Mirror</h3>
-          <ul class="note-list compact">
-            <li>Open-source alternative to Kling AI Motion Control for local motion transfer.</li>
-            <li>Give it a character image and a reference video; it produces a matched animated output.</li>
-            <li>Runs on your own machine with no cloud dependency, API keys, or per-clip fees.</li>
-          </ul>
-          <p class="tag-row"><span>Video</span><span>Local First</span><span>Open Source</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/motion-mirror" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <p class="card-kicker">Agentic Systems</p>
-          <h3>driftfin</h3>
-          <ul class="note-list compact">
-            <li>Autonomous Codex agent for job discovery, role evaluation, and tailored resume generation.</li>
-            <li>Tracks applications in CSV and attempts autosubmission through browser automation.</li>
-            <li>Built as a fork and extension of a career operations workflow.</li>
-          </ul>
-          <p class="tag-row"><span>Agents</span><span>Automation</span><span>Career Ops</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/driftfin" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="card-grid card-grid-three projects-overflow" id="projectsOverflow" hidden>
-        <article class="project-card">
-          <p class="card-kicker">Distributed Systems</p>
-          <h3>Last-Mile Delivery Platform</h3>
-          <ul class="note-list compact">
-            <li>Microservices supply-chain system with nine backend services in Java Spring Boot on AWS.</li>
-            <li>Event-driven APIs with OAuth2, RabbitMQ, Kafka, and sub-100ms request latency.</li>
-            <li>Deployed with Docker and observability tooling for resilient operation under load.</li>
-          </ul>
-          <p class="tag-row"><span>Java</span><span>Spring Boot</span><span>AWS</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/Last-Mile-Delivery-Platform" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <p class="card-kicker">Quant</p>
-          <h3>Black-Scholes Options Pricing Model</h3>
-          <ul class="note-list compact">
-            <li>Python engine for pricing European options with benchmark-level precision.</li>
-            <li>Vectorized batch pricing over 20,000+ contracts in under half a second.</li>
-            <li>CLI and visualization workflows for fast portfolio inspection.</li>
-          </ul>
-          <p class="tag-row"><span>Python</span><span>NumPy</span><span>SciPy</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/blackscholes_pricer" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <p class="card-kicker">ML / Simulation</p>
-          <h3>AI Blackjack Card Counter</h3>
-          <ul class="note-list compact">
-            <li>Blackjack simulator trained with TensorFlow and PyTorch to learn optimal play.</li>
-            <li>Custom data and experimentation pipeline for supervised and reinforcement-style modeling.</li>
-            <li>Tracked EV and tuning outcomes across repeated simulated play.</li>
-          </ul>
-          <p class="tag-row"><span>Python</span><span>TensorFlow</span><span>PyTorch</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/BlackjackCardCounter" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <p class="card-kicker">Web</p>
-          <h3>Gowda Poker Room</h3>
-          <ul class="note-list compact">
-            <li>Zero-backend poker leaderboard for home games that runs fully in the browser.</li>
-            <li>Supports session creation, players, buy-ins, and cash-outs through an admin UI.</li>
-            <li>Persists locally with no logins and no server setup.</li>
-          </ul>
-          <p class="tag-row"><span>JavaScript</span><span>Web</span><span>Gaming</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/gowda-poker-room" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <p class="card-kicker">Education</p>
-          <h3>Special Relativity Physics Engine</h3>
-          <ul class="note-list compact">
-            <li>Interactive web app for simulating relativity scenarios in real time.</li>
-            <li>Explores time dilation, contraction, and simultaneity through direct manipulation.</li>
-            <li>Built with lightweight frontend primitives for speed and clarity.</li>
-          </ul>
-          <p class="tag-row"><span>JavaScript</span><span>HTML</span><span>Physics</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/physicsengine" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-        <article class="project-card">
-          <p class="card-kicker">Data Systems</p>
-          <h3>Infectious Diseases Database</h3>
-          <ul class="note-list compact">
-            <li>Relational database for disease records with practice in joins, aggregates, and CRUD.</li>
-            <li>Populated via insert scripts and queried through SQL workflows.</li>
-            <li>Connected to a Java layer for application-side interaction.</li>
-          </ul>
-          <p class="tag-row"><span>SQL</span><span>Java</span><span>Database</span></p>
-          <div class="card-actions">
-            <a class="button button-outline" href="https://github.com/halli75/infectious_diseases" target="_blank" rel="noreferrer">View Repo</a>
-          </div>
-        </article>
-      </div>
-      <div class="projects-toggle-row">
-        <button class="button button-outline projects-toggle" id="projectsToggle" type="button" aria-expanded="false" aria-controls="projectsOverflow">
-          See More Projects
-        </button>
+      <h1>cs + applied math at umd</h1>
+      <p class="lede">machine learning research, mostly. representation learning and interpretability.</p>
+      <p class="lede">
+        right now: building Halli Engine and researching how vision-language models represent
+        emotion at Algoverse.
+      </p>
+      <p class="lede">outside of that, running, poker, and sports betting.</p>
+      <div class="hero-actions">
+        <a class="button button-solid" href="#projects">View Projects</a>
+        <a class="button button-outline" href="resume.html">Resume</a>
       </div>
     </section>
 
@@ -314,15 +65,37 @@
       </div>
       <div class="timeline-grid">
         <article class="timeline-card">
+          <div class="logo-wrap logo-mark">HE</div>
+          <div class="timeline-copy">
+            <p class="card-kicker">Jun 2026 - Present</p>
+            <h3>Halli Engine | Founder</h3>
+            <ul class="note-list compact">
+              <li>I'm building a text-to-3D engine that grows a coherent region tile by tile, and edits don't ripple into what's already built.</li>
+              <li>Pre-seed, on the YC track. Runs on Grok Imagine and TRELLIS.2 through a scale-to-zero RunPod pipeline.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-card">
+          <div class="logo-wrap"><img src="assets/logos/algoverse.jpg" alt="Algoverse logo" /></div>
+          <div class="timeline-copy">
+            <p class="card-kicker">Jun 2026 - Aug 2026</p>
+            <h3>Algoverse REU | AI Research Fellow</h3>
+            <p class="role-note">Mechanistic interpretability, VLM emotion representation</p>
+            <ul class="note-list compact">
+              <li>Companies deploy vision-language models in emotionally loaded settings, and emotion can drive unsafe behavior without anyone noticing.</li>
+              <li>I trace emotion through three levels: where it enters the image (the face-shortcut and its correction), what structure encodes it (a shared cross-modal appraisal subspace), and what the model does with it (recognizes emotion or adopts it as its own state). Together they map how VLMs see, represent, and respond to emotion.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-card">
           <div class="logo-wrap"><img src="amazon_logo.png" alt="Amazon logo" /></div>
           <div class="timeline-copy">
-            <p class="card-kicker">2025 - Current</p>
+            <p class="card-kicker">2025 - May 2026</p>
             <h3>Amazon | Software Engineer</h3>
             <p class="role-note">Contract via ADC with Project LEO</p>
             <ul class="note-list compact">
-              <li>Built ViT + UNet airport-perimeter segmentation on UK satellite imagery, surpassing 90% IoU across 90+ international airports while cutting GIS labeling time by roughly 70%.</li>
+              <li>Built ViT + UNet airport-perimeter segmentation on UK satellite imagery, surpassing 90% IoU across 90+ international airports while cutting GIS labeling time ~70%.</li>
               <li>Shipped modular PyTorch inference on AWS Fargate and increased throughput 3.2x through CUDA FP16 optimization.</li>
-              <li>Exposed coordinate-based REST APIs and compliant shapefile export workflows across heterogeneous datasets used by 6 operational teams.</li>
             </ul>
           </div>
         </article>
@@ -335,7 +108,6 @@
             <ul class="note-list compact">
               <li>Built Java Spring Boot and SQL APIs for Data Mapper, cutting latency 40% across 12 production endpoints serving 50K+ daily requests.</li>
               <li>Helped migrate a monolith into Azure-hosted microservices while wiring CI/CD through Jenkins and Azure DevOps.</li>
-              <li>Improved deployment speed by 35% and preserved zero downtime across 3 release cycles.</li>
             </ul>
           </div>
         </article>
@@ -346,9 +118,8 @@
             <h3>University of Maryland | AI Research Intern</h3>
             <p class="role-note">College Park, Maryland</p>
             <ul class="note-list compact">
-              <li>Worked with a professor and PhD collaborators on PyTorch and BioPython simulators for multiscale cell-growth modeling.</li>
-              <li>Produced a 10x runtime gain over PDE-based simulation workflows while replacing heavier baselines with ConvLSTM + GNN surrogates.</li>
-              <li>Drove the learned-model error below 2% and contributed to a manuscript submitted to NeurIPS.</li>
+              <li>Built PyTorch and BioPython simulators for multiscale cell-growth modeling with a professor and PhD collaborators.</li>
+              <li>Cut runtime 10x versus PDE-based simulation, held learned-model error below 2%, and contributed to a manuscript submitted to NeurIPS.</li>
             </ul>
           </div>
         </article>
@@ -359,27 +130,274 @@
           <p class="card-kicker">Other Work</p>
           <h3>Amateur Poker (NLHE)</h3>
           <ul class="note-list compact">
-            <li>Track live and online NLHE sessions with EV, lineup context, and bankroll controls instead of relying on anecdotal recall.</li>
-            <li>Use solver study, population tendencies, and post-session review to separate sound decisions from short-run variance.</li>
-            <li>Treat poker as an applied laboratory for calibration, probabilistic reasoning, and decision-making under incomplete information.</li>
+            <li>Track live and online NLHE sessions with EV, lineup context, and bankroll controls.</li>
+            <li>I use it as a laboratory for calibration and decision-making under incomplete information.</li>
           </ul>
         </article>
         <article class="paper-card">
           <p class="card-kicker">Coaching</p>
           <h3>Youth Cross Country / Track &amp; Field Coach</h3>
           <ul class="note-list compact">
-            <li>Coached youth athletes across training plans, race strategy, mechanics, and long-horizon progression.</li>
-            <li>Helped 8 athletes qualify for Northeast regional championships and 4 advance to USATF National Championships.</li>
-            <li>Balanced performance goals with durability, consistency, and age-appropriate development.</li>
+            <li>Coached youth athletes across training plans, race strategy, and long-horizon progression.</li>
+            <li>Coached 8 athletes to Northeast regionals and 4 to USATF Nationals.</li>
           </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section-shell reveal">
+      <div class="section-heading">
+        <h2>Projects</h2>
+      </div>
+
+      <div class="flagship-stack">
+        <article class="flagship-row">
+          <div class="flagship-media">
+            <div class="media-collage">
+              <img src="assets/versailles/hall_of_mirrors.png" alt="Hall of Mirrors room art from Versailles: Court of Whispers" class="collage-main" />
+              <img src="assets/versailles/palace_map.png" alt="In-game palace map UI from Versailles: Court of Whispers" class="collage-sub" />
+            </div>
+          </div>
+          <div class="flagship-copy">
+            <p class="card-kicker">Game · Godot</p>
+            <h3>Versailles: Court of Whispers</h3>
+            <p class="flagship-lede">
+              A narrative game set in 1682 Versailles. Every courtier runs on an LLM. It ships
+              with a quest director, an in-world economy with bribes and gambling, and
+              per-tester telemetry across a 6-person alpha on itch.io.
+            </p>
+            <p class="tag-row"><span>Godot</span><span>LLM Agents</span><span>GDScript</span><span>Supabase</span></p>
+            <div class="card-actions">
+              <a class="button button-outline" href="https://github.com/halli75/versailles-court-of-whispers" target="_blank" rel="noreferrer">View Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="flagship-row flagship-row-reverse">
+          <div class="flagship-media">
+            <div class="media-placeholder">
+              <span>Demo coming soon</span>
+            </div>
+          </div>
+          <div class="flagship-copy">
+            <p class="card-kicker">Open Source · Video</p>
+            <h3>Motion Mirror</h3>
+            <p class="flagship-lede">
+              A local, open-source alternative to Kling AI's Motion Control. Give it a character
+              image and a reference video, and it produces a matched animated output with no
+              cloud dependency and no per-clip fees.
+            </p>
+            <p class="tag-row"><span>PyTorch</span><span>Video</span><span>Local-First</span><span>Open Source</span></p>
+            <div class="card-actions">
+              <a class="button button-outline" href="https://github.com/halli75/motion-mirror" target="_blank" rel="noreferrer">View Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="flagship-row">
+          <div class="flagship-media">
+            <video id="hivemindVideo" class="video-cropped" src="assets/hivemind/e2e-200-agents.webm" muted loop playsinline preload="metadata" controls></video>
+          </div>
+          <div class="flagship-copy">
+            <p class="card-kicker">Multi-Agent · DeFi</p>
+            <h3>HIVEMIND</h3>
+            <p class="flagship-lede">
+              A DeFi swarm-intelligence engine built for the ETHGlobal OpenAgents hackathon.
+              Agents stress-test strategies against real on-chain data: Uniswap pool TVL, 90 days
+              of ETH price history, whale wallet distributions. HIVEMIND turns the winning
+              strategy into an iNFT-backed agent that executes a real trade, verified live on
+              Sepolia.
+            </p>
+            <p class="tag-row"><span>Multi-Agent</span><span>FastAPI</span><span>Solidity</span><span>0G / Gensyn AXL</span></p>
+            <div class="card-actions">
+              <a class="button button-outline" href="https://github.com/halli75/HIVEMIND" target="_blank" rel="noreferrer">View Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="flagship-row flagship-row-reverse">
+          <div class="flagship-media">
+            <video src="assets/halli-engine/village_flythrough.mp4" muted loop playsinline preload="metadata" controls></video>
+          </div>
+          <div class="flagship-copy">
+            <p class="card-kicker">Founder · Pre-Seed</p>
+            <h3>Halli Engine</h3>
+            <p class="flagship-lede">
+              Text-to-3D world-authoring engine. "Grow worlds. Don't generate them." You give it
+              a prompt, and it grows a coherent 3D region, tile by tile, without rippling edits
+              through what's already built. It runs on Grok Imagine and TRELLIS.2 through a
+              scale-to-zero RunPod endpoint.
+            </p>
+            <p class="tag-row"><span>3D Generation</span><span>RunPod</span><span>Computer Vision</span></p>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-grid card-grid-three projects-overflow" id="projectsOverflow" hidden>
+        <article class="project-card">
+          <div class="featured-media">
+            <div class="media-placeholder media-placeholder-small"><span>Screenshot pending</span></div>
+          </div>
+          <p class="card-kicker">Web · Gaming</p>
+          <h3>Gowda Poker Room</h3>
+          <ul class="note-list compact">
+            <li>Tracks sessions, buy-ins, and cash-outs for home poker games with no backend.</li>
+            <li>Runs fully in the browser. No logins.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="https://halli75.github.io/gowda-poker-room/" target="_blank" rel="noreferrer">Live Demo</a>
+            <a class="button button-outline" href="https://github.com/halli75/gowda-poker-room" target="_blank" rel="noreferrer">Repo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="featured-media"><img src="assets/graphics/driftfin.svg" alt="driftfin pipeline diagram" /></div>
+          <p class="card-kicker">Agentic Systems</p>
+          <h3>driftfin</h3>
+          <ul class="note-list compact">
+            <li>Finds jobs, evaluates the roles, and writes a tailored resume for each one.</li>
+            <li>Tracks applications in a CSV and submits them through the browser.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="https://github.com/halli75/driftfin" target="_blank" rel="noreferrer">View Repo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="featured-media"><img src="assets/graphics/escapematrix.svg" alt="AI Content Creation Platform pipeline diagram" /></div>
+          <p class="card-kicker">Platform</p>
+          <h3>AI Content Creation Platform</h3>
+          <ul class="note-list compact">
+            <li>Trains custom characters with LoRA and manages their wardrobes.</li>
+            <li>Generates images and video, and swaps faces and characters with pose control.</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <div class="featured-media"><img src="assets/graphics/Last-Mile-Delivery-Platform.svg" alt="Last-Mile Delivery Platform service diagram" /></div>
+          <p class="card-kicker">Distributed Systems</p>
+          <h3>Last-Mile Delivery Platform</h3>
+          <ul class="note-list compact">
+            <li>Runs a nine-service supply-chain system in Java Spring Boot on AWS.</li>
+            <li>Wires event-driven APIs through OAuth2, RabbitMQ, and Kafka, and holds latency under 100ms.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="https://github.com/halli75/Last-Mile-Delivery-Platform" target="_blank" rel="noreferrer">View Repo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="featured-media"><img src="assets/graphics/blackscholes_pricer.svg" alt="Black-Scholes pricing curve diagram" /></div>
+          <p class="card-kicker">Quant</p>
+          <h3>Black-Scholes Options Pricing Model</h3>
+          <ul class="note-list compact">
+            <li>Prices European options in Python with benchmark-level precision.</li>
+            <li>Batch-prices 20,000+ contracts in under half a second.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="https://github.com/halli75/blackscholes_pricer" target="_blank" rel="noreferrer">View Repo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="featured-media"><img src="assets/graphics/BlackjackCardCounter.svg" alt="Blackjack EV curve diagram" /></div>
+          <p class="card-kicker">ML / Simulation</p>
+          <h3>AI Blackjack Card Counter</h3>
+          <ul class="note-list compact">
+            <li>Trains a blackjack simulator in TensorFlow and PyTorch to find optimal play.</li>
+            <li>Tracks EV and tuning results across repeated simulated play.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="https://github.com/halli75/BlackjackCardCounter" target="_blank" rel="noreferrer">View Repo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="featured-media" id="physicsengineMedia"><img src="assets/graphics/physicsengine.svg" alt="Special Relativity physics engine diagram" /></div>
+          <p class="card-kicker">Education</p>
+          <h3>Special Relativity Physics Engine</h3>
+          <ul class="note-list compact">
+            <li>Simulates time dilation, contraction, and simultaneity in real time, in the browser.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="https://github.com/halli75/physicsengine" target="_blank" rel="noreferrer">View Repo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="featured-media"><img src="assets/graphics/infectious_diseases.svg" alt="Infectious diseases database schema diagram" /></div>
+          <p class="card-kicker">Data Systems</p>
+          <h3>Infectious Diseases Database</h3>
+          <ul class="note-list compact">
+            <li>Stores disease records in a relational database, with joins, aggregates, and full CRUD.</li>
+            <li>A Java layer handles application-side interaction.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="https://github.com/halli75/infectious_diseases" target="_blank" rel="noreferrer">View Repo</a>
+          </div>
+        </article>
+      </div>
+      <div class="projects-toggle-row">
+        <button class="button button-solid projects-toggle" id="projectsToggle" type="button" aria-expanded="false" aria-controls="projectsOverflow">
+          Show 8 More Projects
+        </button>
+      </div>
+    </section>
+
+    <section id="research" class="section-shell reveal">
+      <div class="section-heading">
+        <h2>Research</h2>
+      </div>
+      <div class="card-grid card-grid-three">
+        <article class="paper-card">
+          <p class="card-kicker">Completed / 2025-2026</p>
+          <h3>Walk-Forward Econometric-Graph Models for Volatility Regime Detection</h3>
+          <ul class="note-list compact">
+            <li>Walk-forward validation cuts the generalization gap single-split evaluation inflates in nonstationary markets.</li>
+            <li>EGARCH, HAR-RV, and MS-GARCH remain strong baselines; learned geometry helps most on event-level detection and hybrid ensembles.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="tda-gdl-regimeshift.pdf" target="_blank" rel="noreferrer">View PDF</a>
+            <a class="button button-outline" href="https://github.com/halli75/tda-gdl-regimeshift" target="_blank" rel="noreferrer">View Repo</a>
+          </div>
+        </article>
+        <article class="paper-card">
+          <p class="card-kicker">WIP / JEPA Theory</p>
+          <h3>Geometry-Adaptive JEPA</h3>
+          <ul class="note-list compact">
+            <li>Isotropic SIGReg prior is provably suboptimal when intrinsic dimension <code>k</code> is smaller than latent dimension <code>d</code>.</li>
+            <li>Introduces MASIGReg: anti-collapse guarantees, <code>O(k)</code> effective complexity.</li>
+          </ul>
+          <div class="status-chip">Work In Progress</div>
+        </article>
+        <article class="paper-card">
+          <p class="card-kicker">WIP / Algoverse REU</p>
+          <h3>Mechanistic Interpretability of Emotion in Vision-Language Models</h3>
+          <ul class="note-list compact">
+            <li>Traces where emotion enters the image (the face-shortcut and its correction), whether the representation is shared across modalities, and whether the model recognizes emotion or adopts it as its own state.</li>
+            <li>The project maps how VLMs see, represent, and respond to emotion, and gives a lever to monitor or steer it for safer deployment.</li>
+          </ul>
+          <div class="status-chip">Work In Progress</div>
+        </article>
+        <article class="paper-card">
+          <p class="card-kicker">Research / 2023-2024</p>
+          <h3>Hybrid DL &amp; NLP Cybersecurity for Small Businesses</h3>
+          <ul class="note-list compact">
+            <li>Surveys DL/NLP/RL cloud-security stacks; benchmarked intrusion and phishing systems near 98-99%+ accuracy.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="Cybersecurity final paper (6).pdf" target="_blank" rel="noreferrer">View PDF</a>
+          </div>
+        </article>
+        <article class="paper-card">
+          <p class="card-kicker">Research / 2022</p>
+          <h3>NFT Valuation &amp; Global Market Impact</h3>
+          <ul class="note-list compact">
+            <li>Collectible NFTs carried materially higher risk than traditional investments under standard valuation frameworks.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-outline" href="paper1.pdf" target="_blank" rel="noreferrer">View PDF</a>
+          </div>
         </article>
       </div>
     </section>
 
     <section id="analytics" class="section-shell reveal">
       <div class="section-heading">
-        <p class="eyebrow">Field Notes</p>
-        <h2>Live side channels: endurance, edges, and repeatable decision-making.</h2>
+        <h2>Hobbies</h2>
       </div>
 
       <div class="analytics-layout">
@@ -392,16 +410,14 @@
             <div class="chip-group">
               <button class="chip is-active" type="button" data-activity-filter="all">All</button>
               <button class="chip" type="button" data-activity-filter="Run">Run</button>
-              <button class="chip" type="button" data-activity-filter="Ride">Ride</button>
-              <button class="chip" type="button" data-activity-filter="Swim">Swim</button>
             </div>
           </div>
           <img class="analytics-art" src="run_art.png" alt="Running artwork" />
           <div class="metrics-grid">
-            <div class="metric-box"><span class="metric-label">Distance</span><strong id="trainingDistance">0.0 km</strong></div>
+            <div class="metric-box"><span class="metric-label">Distance</span><strong id="trainingDistance">0.0 mi</strong></div>
             <div class="metric-box"><span class="metric-label">Hours</span><strong id="trainingHours">0.0 h</strong></div>
             <div class="metric-box"><span class="metric-label">Sessions</span><strong id="trainingCount">0</strong></div>
-            <div class="metric-box"><span class="metric-label">Longest</span><strong id="trainingLongest">0.0 km</strong></div>
+            <div class="metric-box"><span class="metric-label">Longest</span><strong id="trainingLongest">0.0 mi</strong></div>
           </div>
           <div class="chart-shell">
             <canvas id="trainingChart" aria-label="Weekly training chart"></canvas>
@@ -462,64 +478,26 @@
 
     <section id="skills" class="section-shell reveal">
       <div class="section-heading">
-        <p class="eyebrow">Stack</p>
-        <h2>Languages, frameworks, and infrastructure.</h2>
+        <h2>Skills</h2>
       </div>
       <div class="skills-ledger">
         <article class="ledger-block">
-          <p class="card-kicker">Languages</p>
+          <p class="card-kicker">Languages &amp; ML</p>
           <div class="tag-row">
-            <span>Python</span><span>Java</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>R</span>
+            <span>Python</span><span>Java</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>R</span><span>PyTorch</span><span>TensorFlow</span><span>LoRA Pipelines</span><span>GNNs</span><span>Representation Learning</span>
           </div>
         </article>
         <article class="ledger-block">
-          <p class="card-kicker">ML / AI</p>
+          <p class="card-kicker">Systems &amp; Cloud</p>
           <div class="tag-row">
-            <span>PyTorch</span><span>TensorFlow</span><span>LoRA Pipelines</span><span>Diffusion Workflows</span><span>GNNs</span><span>Representation Learning</span><span>scikit-learn</span>
+            <span>Spring Boot</span><span>Node.js</span><span>React</span><span>REST APIs</span><span>Microservices</span><span>AWS</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Fargate</span><span>RabbitMQ</span><span>Kafka</span><span>CUDA</span><span>Linux</span>
           </div>
         </article>
         <article class="ledger-block">
-          <p class="card-kicker">Quant / Scientific Computing</p>
+          <p class="card-kicker">Quant &amp; Scientific Computing</p>
           <div class="tag-row">
             <span>NumPy</span><span>SciPy</span><span>pandas</span><span>statsmodels</span><span>TDA</span><span>yfinance</span><span>BioPython</span><span>OpenMM</span>
           </div>
-        </article>
-        <article class="ledger-block">
-          <p class="card-kicker">Backend / Applications</p>
-          <div class="tag-row">
-            <span>Spring Boot</span><span>Node.js</span><span>React</span><span>REST APIs</span><span>SQL Systems</span><span>Microservices</span><span>Agentic Tooling</span>
-          </div>
-        </article>
-        <article class="ledger-block">
-          <p class="card-kicker">Cloud / Infrastructure</p>
-          <div class="tag-row">
-            <span>AWS</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Fargate</span><span>Jenkins</span><span>Azure DevOps</span><span>Git</span><span>RabbitMQ</span><span>Kafka</span><span>CUDA</span><span>Linux</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="overview section-shell section-subtle reveal">
-      <div class="section-heading">
-        <p class="eyebrow">Positioning</p>
-        <h2>Built for fast signal checks.</h2>
-        <p class="section-copy">The site is meant to make research depth, build range, and execution style legible in a single pass.</p>
-      </div>
-      <div class="overview-grid">
-        <article class="paper-card">
-          <p class="card-kicker">Why this format</p>
-          <h3>Proofs to products</h3>
-          <p>It is optimized for readers who want to see theoretical work, production systems, and implementation judgment side by side.</p>
-        </article>
-        <article class="paper-card">
-          <p class="card-kicker">Audience</p>
-          <h3>Who it is for</h3>
-          <p>Research groups, startups, and engineering teams evaluating whether I can move between depth, speed, and applied decision-making.</p>
-        </article>
-        <article class="paper-card">
-          <p class="card-kicker">Outside the lab</p>
-          <h3>Decision-making habits</h3>
-          <p>Distance running, poker, sports betting, chess, and long-horizon thinking under uncertainty shape how I work.</p>
         </article>
       </div>
     </section>
@@ -527,8 +505,8 @@
 
   <footer class="site-footer">
     <div>
-      <p class="eyebrow">Arnav Gowda</p>
-      <p>Research, systems, and durable engineering judgment.</p>
+      <p class="footer-name">Arnav Gowda</p>
+      <p>Machine learning research and systems I've shipped.</p>
     </div>
     <div class="footer-links">
       <a href="resume.html">Resume</a>
@@ -537,6 +515,6 @@
     </div>
   </footer>
 
-  <script src="site.js"></script>
+  <script src="site.js?v=2"></script>
 </body>
 </html>

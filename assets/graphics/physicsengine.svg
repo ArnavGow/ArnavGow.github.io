@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect x="0" y="0" width="600" height="400" fill="#FFFFFF" />
+  <!-- spacetime diagram: worldline + light cone -->
+  <line x1="80" y1="360" x2="80" y2="40" stroke="#111111" stroke-width="1.5" />
+  <line x1="80" y1="360" x2="540" y2="360" stroke="#111111" stroke-width="1.5" />
+  <text x="86" y="52" font-family="Inter, sans-serif" font-size="12" fill="#111111">t</text>
+  <text x="528" y="378" font-family="Inter, sans-serif" font-size="12" fill="#111111">x</text>
+
+  <!-- light cone lines (45 degrees) -->
+  <line x1="80" y1="200" x2="300" y2="40" stroke="#DADAD8" stroke-width="1.2" />
+  <line x1="80" y1="200" x2="300" y2="360" stroke="#DADAD8" stroke-width="1.2" />
+  <line x1="80" y1="200" x2="-140" y2="40" stroke="#DADAD8" stroke-width="1.2" />
+  <line x1="80" y1="200" x2="-140" y2="360" stroke="#DADAD8" stroke-width="1.2" />
+
+  <!-- rest-frame worldline -->
+  <line x1="80" y1="200" x2="80" y2="60" stroke="#111111" stroke-width="1.5" stroke-dasharray="4 3" />
+
+  <!-- boosted worldline (time dilation) -->
+  <line x1="80" y1="200" x2="220" y2="60" stroke="#111111" stroke-width="2" />
+  <circle cx="80" cy="200" r="3.5" fill="#111111" />
+  <circle cx="220" cy="60" r="3.5" fill="#111111" />
+
+  <text x="230" y="58" font-family="Inter, sans-serif" font-size="11" fill="rgba(17,17,17,0.65)">boosted frame</text>
+  <text x="86" y="72" font-family="Inter, sans-serif" font-size="11" fill="rgba(17,17,17,0.65)">rest frame</text>
+
+  <text x="80" y="30" font-family="IBM Plex Mono, monospace" font-size="12" fill="rgba(17,17,17,0.5)">SPECIAL RELATIVITY — WORLDLINE + LIGHT CONE</text>
+</svg>
