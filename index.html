@@ -47,9 +47,10 @@
           <img src="assets/halli/terrain.webp" alt="Generated village placed on a reconstructed terrain" loading="lazy" width="1280" height="800">
         </div>
         <div class="meta">
-          <h3>Halli Engine <span class="when">2026 –</span></h3>
-          <p>Venture-backed 3D world generation. A prompt becomes a scene plan, then images, then meshes and textures, then a composed, explorable world that drops into Godot or Unreal. I lead the technical work: the generation pipeline (TRELLIS, Hunyuan3D, DeepMesh) on serverless GPUs, plus two in-house 2B-parameter models for scene composition and background generation.</p>
-          <p class="tags">Python · PyTorch · TRELLIS.2 · RunPod · Blender · Unreal · Godot</p>
+          <h3>The AI Game Engine <span class="when">2026 –</span></h3>
+          <p>Describe a world, get an explorable one. A director model grows the world tile by tile from a single world spec, and every object it plans is built for real: prompt to Grok image to TRELLIS.2 mesh on a scale-to-zero RunPod worker, then grounded, dressed, lit and assembled into one GLB that opens in Godot or, through a small HalliBridge plugin, Unreal.</p>
+          <p>The hard part is keeping a world coherent as it grows. Each tile sees an invariant style anchor plus level-of-detail summaries of its neighbours; in a blind-judged ablation over 29 tiles that held style adherence at 8.6/10, against 3.0 for a sliding-window baseline. Edits re-plan one tile without rippling through the rest, and third-party terrain can be swapped in underneath as a base layer.</p>
+          <p class="tags">Python · LLM planning · TRELLIS.2 · RunPod serverless · Blender · Unreal · Godot</p>
         </div>
       </article>
 
@@ -98,28 +99,40 @@
       <h2 id="research" class="label">Research</h2>
 
       <article class="paper">
-        <figure class="media wide plain">
-          <img src="assets/research/incidental-images.webp" alt="Bar charts: refusal rates rise when any photo is added, regardless of its labeled emotion, across three models" loading="lazy" width="1037" height="413">
-        </figure>
-        <h3><a href="https://openreview.net/forum?id=6FrMBahnU3">Incidental images change VLM decisions</a></h3>
-        <p class="authors"><strong>Arnav Gowda</strong>, Charlotte Li, Sneheel Sarangi, Syed Islam</p>
-        <p class="venue">VLM4RWD @ NeurIPS 2026 · Poster</p>
-        <p>An emotionally charged photo was expected to bias a model's decisions. The labeled emotion mostly doesn't; adding any photograph often does, raising refusals of benign requests from 0.13 to as high as 0.51.</p>
+        <a class="preview" href="https://openreview.net/pdf?id=6FrMBahnU3" aria-label="Open PDF: Incidental images change VLM decisions">
+          <img src="assets/research/incidental-images-p1.webp" alt="" loading="lazy" width="360" height="293"><span>PDF</span>
+        </a>
+        <div>
+          <h3><a href="https://openreview.net/forum?id=6FrMBahnU3">Incidental images change VLM decisions</a></h3>
+          <p class="authors"><strong>Arnav Gowda</strong>, Charlotte Li, Sneheel Sarangi, Syed Islam</p>
+          <p class="venue">VLM4RWD @ NeurIPS 2026 · Poster</p>
+          <p>An emotionally charged photo was expected to bias a model's decisions. The labeled emotion mostly doesn't; adding any photograph often does, raising refusals of benign requests from 0.13 to as high as 0.51.</p>
+        </div>
       </article>
 
       <article class="paper">
-        <h3><a href="https://openreview.net/forum?id=81xO5Zwlgw">Does Negative Text Pull Harder? A Cross-Modal Valence Asymmetry Depends on How It Is Read</a></h3>
-        <p class="authors">Syed Islam, Sneheel Sarangi, Charlotte Li, <strong>Arnav Gowda</strong>, Ruizhe Li</p>
-        <p class="venue">VLM4RWD @ NeurIPS 2026 · Poster</p>
-        <p>Negative text pulls a VLM's emotion judgment of an image harder than matched positive text, but the size and even the sign of the effect depend on the readout.</p>
+        <a class="preview" href="https://openreview.net/pdf?id=81xO5Zwlgw" aria-label="Open PDF: Does Negative Text Pull Harder?">
+          <img src="assets/research/valence-p1.webp" alt="" loading="lazy" width="360" height="293"><span>PDF</span>
+        </a>
+        <div>
+          <h3><a href="https://openreview.net/forum?id=81xO5Zwlgw">Does Negative Text Pull Harder? A Cross-Modal Valence Asymmetry Depends on How It Is Read</a></h3>
+          <p class="authors">Syed Islam, Sneheel Sarangi, Charlotte Li, <strong>Arnav Gowda</strong>, Ruizhe Li</p>
+          <p class="venue">VLM4RWD @ NeurIPS 2026 · Poster</p>
+          <p>Negative text pulls a VLM's emotion judgment of an image harder than matched positive text, but the size and even the sign of the effect depend on the readout.</p>
+        </div>
       </article>
 
       <article class="paper">
-        <h3><a href="tda-gdl-regimeshift.pdf">A Walk-Forward Evaluation of Hybrid Econometric–Graph Models for Volatility Regime Detection</a></h3>
-        <p class="authors"><strong>Arnav Gowda</strong></p>
-        <p class="venue">ICAIF 2026</p>
-        <p>Persistent homology and graph neural networks for detecting market regime shifts across seven high-frequency equity markets, and an honest account of when classical baselines still win. Related: a GNAN model contributed to PyTorch Geometric.</p>
-        <p class="actions"><a href="tda-gdl-regimeshift.pdf">PDF</a><a href="https://github.com/ArnavGow/tda-gdl-regimeshift">Code ↗</a></p>
+        <a class="preview" href="tda-gdl-regimeshift.pdf" aria-label="Open PDF: Walk-Forward Evaluation of Hybrid Econometric–Graph Models">
+          <img src="assets/research/regime-p1.webp" alt="" loading="lazy" width="360" height="293"><span>PDF</span>
+        </a>
+        <div>
+          <h3><a href="tda-gdl-regimeshift.pdf">A Walk-Forward Evaluation of Hybrid Econometric–Graph Models for Volatility Regime Detection</a></h3>
+          <p class="authors"><strong>Arnav Gowda</strong></p>
+          <p class="venue">ICAIF 2026</p>
+          <p>Persistent homology and graph neural networks for detecting market regime shifts across seven high-frequency equity markets, and an honest account of when classical baselines still win. Related: a GNAN model contributed to PyTorch Geometric.</p>
+          <p class="actions"><a href="https://github.com/ArnavGow/tda-gdl-regimeshift">Code ↗</a></p>
+        </div>
       </article>
     </section>
 
